@@ -1,0 +1,15 @@
+Porter Importer on Linux and Steam Deck
+
+1. Extract the whole zip.
+2. Open a terminal in the Importer folder and type:
+
+       sh porter-importer.sh
+
+   Many desktops can also do it with a right click on porter-importer.sh: Run in Konsole, or Run as a Program.
+   On Steam Deck, switch to Desktop Mode first.
+3. Leave it open, and in s&box hold C, then Porter.
+
+It needs Python 3, which nearly every Linux already has. Don't use sudo.
+If Steam is somewhere unusual:  sh porter-importer.sh --steam /path/to/Steam
+
+Windows players don't need these files. They start "Porter Importer".
